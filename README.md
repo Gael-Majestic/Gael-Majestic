@@ -30,4 +30,4 @@ My MTech study looks at synthetic traffic with a formal differential privacy gua
 
 #### Contact
 
-ORCID: [https://orcid.org/0009-0001-3410-6319](https://orcid.org/0009-0001-3410-6319). Questions about the research code are welcome as issues in SIM_PE_NS-3.
+ORCID: [https://orcid.org/0009-0001-3410-6319](https://orcid.org/0009-0001-3410-6319). 
